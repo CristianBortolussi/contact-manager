@@ -1,0 +1,14 @@
+[
+    {
+        "nome": "francesco",
+        "cognome": "totti",
+        "telefono": "456",
+        "email": "francesco.totti"
+    },
+    {
+        "nome": "paulo",
+        "cognome": "dybala",
+        "telefono": "789",
+        "email": "paulo.joya"
+    }
+]
